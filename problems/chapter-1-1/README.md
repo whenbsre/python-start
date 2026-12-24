@@ -20,11 +20,11 @@
 | [1.1.6](https://python-theory-makarov.vercel.app/zadachnik/1-1/index.html#p6) | Возраст через несколько лет | ★☆☆ | [`task_06.py`](task_06.py) | — |
 | [1.1.7](https://python-theory-makarov.vercel.app/zadachnik/1-1/index.html#p7) | Погода для туриста | ★★☆ | [`task_07.py`](task_07.py) | — |
 | [1.1.8](https://python-theory-makarov.vercel.app/zadachnik/1-1/index.html#p8) | Счёт в кафе | ★★☆ | [`task_08.py`](task_08.py) | — |
-| [1.1.9](https://python-theory-makarov.vercel.app/zadachnik/1-1/index.html#p9) | Смета на покраску | ★★☆ | [`task_09.py`](task_09.py) | — |
+| [1.1.9](https://python-theory-makarov.vercel.app/zadachnik/1-1/index.html#p9) | Смета на покраску | ★★☆ | [`task_09.py`](task_09.py) | решено |
 | [1.1.10](https://python-theory-makarov.vercel.app/zadachnik/1-1/index.html#p10) | Траты на такси за три дня | ★★☆ | [`task_10.py`](task_10.py) | — |
 | [1.1.11](https://python-theory-makarov.vercel.app/zadachnik/1-1/index.html#p11) | Рассрочка без переплаты | ★★☆ | [`task_11.py`](task_11.py) | — |
 | [1.1.12](https://python-theory-makarov.vercel.app/zadachnik/1-1/index.html#p12) | Счёт за мобильную связь | ★★☆ | [`task_12.py`](task_12.py) | — |
 | [1.1.13](https://python-theory-makarov.vercel.app/zadachnik/1-1/index.html#p13) | Поменять значения через третью переменную | ★★☆ | [`task_13.py`](task_13.py) | — |
-| [1.1.14](https://python-theory-makarov.vercel.app/zadachnik/1-1/index.html#p14) | Баланс карты за неделю | ★★★ | [`task_14.py`](task_14.py) | — |
+| [1.1.14](https://python-theory-makarov.vercel.app/zadachnik/1-1/index.html#p14) | Баланс карты за неделю | ★★★ | [`task_14.py`](task_14.py) | решено |
 | [1.1.15](https://python-theory-makarov.vercel.app/zadachnik/1-1/index.html#p15) | Рецепт на другое число порций | ★★★ | [`task_15.py`](task_15.py) | — |
 | [1.1.16](https://python-theory-makarov.vercel.app/zadachnik/1-1/index.html#p16) | Средняя скорость в поездке | ★★★ | [`task_16.py`](task_16.py) | — |
