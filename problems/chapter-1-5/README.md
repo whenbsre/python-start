@@ -15,12 +15,12 @@
 | [1.5.4](https://python-theory-makarov.vercel.app/zadachnik/1-5/index.html#p4) | Удвоенное число | ★☆☆ | `task_04.py` | — |
 | [1.5.5](https://python-theory-makarov.vercel.app/zadachnik/1-5/index.html#p5) | Площадь квадратной плитки | ★☆☆ | `task_05.py` | — |
 | [1.5.6](https://python-theory-makarov.vercel.app/zadachnik/1-5/index.html#p6) | Сколько лет до совершеннолетия | ★☆☆ | `task_06.py` | — |
-| [1.5.7](https://python-theory-makarov.vercel.app/zadachnik/1-5/index.html#p7) | Поездка на машине | ★★☆ | `task_07.py` | — |
+| [1.5.7](https://python-theory-makarov.vercel.app/zadachnik/1-5/index.html#p7) | Поездка на машине | ★★☆ | [`task_07.py`](task_07.py) | решено |
 | [1.5.8](https://python-theory-makarov.vercel.app/zadachnik/1-5/index.html#p8) | Зарплата на руки | ★★☆ | `task_08.py` | — |
 | [1.5.9](https://python-theory-makarov.vercel.app/zadachnik/1-5/index.html#p9) | Скорость в метрах в секунду | ★★☆ | `task_09.py` | — |
-| [1.5.10](https://python-theory-makarov.vercel.app/zadachnik/1-5/index.html#p10) | Стоимость поездки на такси | ★★☆ | `task_10.py` | — |
+| [1.5.10](https://python-theory-makarov.vercel.app/zadachnik/1-5/index.html#p10) | Стоимость поездки на такси | ★★☆ | [`task_10.py`](task_10.py) | решено |
 | [1.5.11](https://python-theory-makarov.vercel.app/zadachnik/1-5/index.html#p11) | Обои для комнаты | ★★☆ | `task_11.py` | — |
 | [1.5.12](https://python-theory-makarov.vercel.app/zadachnik/1-5/index.html#p12) | Доход по вкладу за месяц | ★★☆ | `task_12.py` | — |
 | [1.5.13](https://python-theory-makarov.vercel.app/zadachnik/1-5/index.html#p13) | Строка или число | ★★☆ | `task_13.py` | — |
-| [1.5.14](https://python-theory-makarov.vercel.app/zadachnik/1-5/index.html#p14) | Сколько качать фильм | ★★★ | `task_14.py` | — |
+| [1.5.14](https://python-theory-makarov.vercel.app/zadachnik/1-5/index.html#p14) | Сколько качать фильм | ★★★ | [`task_14.py`](task_14.py) | решено |
 | [1.5.15](https://python-theory-makarov.vercel.app/zadachnik/1-5/index.html#p15) | Хватит ли бензина | ★★★ | `task_15.py` | — |
