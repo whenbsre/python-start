@@ -1,10 +1,9 @@
-# boarding = int(input("Посадка, руб.: "))
-# per_km = int(input("Цена 1 км, руб.: "))
-# distance = int(input("Расстояние, км: "))
-# cost = boarding + per_km * distance
-# print("Стоимость поездки:", cost, "руб.")
+# posadka = int(input("плата за посадку: "))
+# per_km = int(input("плата за 1 км: "))
+# dlina = int(input("длина всей поездки: "))
 
-
+# itog = posadka + per_km * dlina 
+# print(f"Стоимость поездки: {itog}")
 
 # text = input("Число: ")
 # number = int(text)
@@ -73,3 +72,91 @@
 # new_price = price - saving
 # print(f"Цена по карте: {new_price:.2f} руб.")
 # print("Экономия, руб.:", round(saving,3))
+
+
+# # Ввод
+# balance = int(input("Баланс, руб.: "))
+# price = int(input("Цена, руб.: "))
+
+# # Выбор
+# if balance >= price:
+#     balance -= price
+#     print("Покупка оплачена")
+#     print("Остаток:", balance, "руб.")
+# else:
+#     shortage = price - balance
+#     print("Недостаточно средств")
+#     print("Не хватает:", shortage, "руб.")
+
+
+
+# # Ввод
+# hours = int(input("Часов стоянки: "))
+
+# # Выбор цены часа
+# if hours <= 1:
+#     rate = 0
+# elif hours <= 3:
+#     rate = 100
+# else:
+#     rate = 150
+
+# # Расчёт
+# cost = hours * rate
+
+# # Вывод
+# print("Цена часа:", rate, "руб.")
+# print("К оплате:", cost, "руб.")
+
+
+
+# # Ввод
+# age = int(input("Возраст: "))
+
+# # Выбор
+# if age < 0 or age > 120:
+#     print("Ошибка ввода")
+# elif age < 18:
+#     print("Детский билет: 300 руб.")
+# elif age < 65:
+#     print("Взрослый билет: 600 руб.")
+# else:
+#     print("Льготный билет: 400 руб.")
+
+# a = int(input("Введите число:"))
+
+# if  a% 2 == 0:
+#    print("Число четное")
+# else:
+#     print("число нечетное" )
+
+# popolnenie = int(input("Пополнение:"))
+# if popolnenie > 0:
+#     print("Пополнение")
+# elif popolnenie == 0:
+#     print("без изменений")
+# else:
+#     print("списание") 
+
+# tovar1 = int(input("цена в первом магазине:"))
+# tovar2 = int(input("цена во втором магазине"))
+# if tovar1 > tovar2:
+#     print("Во втором дешевле")
+# elif tovar1< tovar2:
+#     print("В первом дешевле")
+# else:
+#     print("Цены одинаковые")
+
+# a = int(input("введите час:"))
+# if a == 24:
+#     a=0
+# if a < 0 or a > 23:
+#     print("нет такого часа")
+# elif a >= 0 and a<= 5:
+#     print("ночь") 
+# elif a >= 6 and a<= 11:  
+#     print("утро")
+# elif a >= 12 and a<= 17:
+#     print("день")
+# elif a >= 18 and a<= 23:
+#     print("вечер")
